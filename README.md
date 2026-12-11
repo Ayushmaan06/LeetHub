@@ -994,6 +994,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Ayushmaan06/LeetHub/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3797-design-spreadsheet](https://github.com/Ayushmaan06/LeetHub/tree/master/3797-design-spreadsheet) |
 | [3838-weighted-word-mapping](https://github.com/Ayushmaan06/LeetHub/tree/master/3838-weighted-word-mapping) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ayushmaan06/LeetHub/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -1993,6 +1994,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Ayushmaan06/LeetHub/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Ayushmaan06/LeetHub/tree/master/3643-flip-square-submatrix-vertically) |
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/Ayushmaan06/LeetHub/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ayushmaan06/LeetHub/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
